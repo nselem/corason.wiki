@@ -7,13 +7,23 @@
  Among docker advantages are reproducibility and compatibility on practically every machine.
 
 
--perl  
-*SVG module
-[perl SVG] (http://perlmaven.com/scalable-vector-graphics-with-perl) at perl Maven  
+- [Perl]  (https://www.perl.org/)
+  Perl is a programming language widely used in bioinformatics  
+ 
+  CORASON output contains an SVG file, SVG stands for scalable vector graphics. SVG files are scalable, high quality figures, that never loose resolution. SVG images can be created and edited with any text editor. All major modern web browsers—including Mozilla Firefox, Internet Explorer, Google Chrome, Opera, Safari, and Microsoft Edge—have at least some degree of SVG rendering support.
 
--[blast]
+* SVG perl module  
+  [perl SVG] (http://perlmaven.com/scalable-vector-graphics-with-perl) introduction at perl Maven  
+  [SVG ] http://www.w3schools.com/svg/ tutorial at W3 schools
 
--[muscle]
--[Gblocks]
--[quicktree]
--[newick tools]
+- [blast] 
+
+
+- [muscle] (http://www.drive5.com/muscle/)
+  Sequence alignment tool, MUSCLE stands for MUltiple Sequence Comparison by Log- Expectation.
+  
+- [Gblocks]
+
+- [quicktree]
+
+- [newick tools]
