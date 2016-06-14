@@ -4,7 +4,7 @@ Data-Driven Documents
 ===============
 
 - [[Home]]
-- [[Biological description]]
+- [[Biological Introduction]]
 - [[Software description]]
 - [[Input files]]
 - [[Output files]]
