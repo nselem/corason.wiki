@@ -9,7 +9,7 @@ Data-Driven Documents
 - [[Input files]]
 - [[Output files]]
 - [[Examples]]
-- [[Installation Guide]]
+- [[Installation ]]
 - [[Detail Tutorial]]
 - [[Flow Diagram]]
 - [[Software Links]]
