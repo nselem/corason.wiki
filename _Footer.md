@@ -1,1 +1,1 @@
-Just testing footer
+[[ Installation ]] [[Input files]] [[Examples]] 
