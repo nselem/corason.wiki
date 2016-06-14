@@ -2,7 +2,7 @@
 [[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Cluster.png|alt=Clusters]]  
   
 **CORASON-BGC** tool  
-by Sélem Nelly and Cruz-Morales  
+by Sélem-Mojica Nelly and Cruz-Morales Pablo 
 - Installation 
  [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md)
 - Introduction  
