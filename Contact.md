@@ -2,10 +2,10 @@
 
 [Nelly Sélem Mojica] (https://github.com/nselem)   
 nelly.selem@cinvestav.mx  
-software developer
+software developer and biology pipe-line
 
 Pablo Cruz Morales  
-Biology pipe line 
+Biology pipe line main designer
 
 Francisco Barona-Gomez  
 Head group Laboratory
