@@ -25,8 +25,8 @@ Create a quick tree with the genomic core of clusters.
 Draw an SVG file of the hit-clusters sorted according to core genomic tree (3_Draw.pl)
 
 Links to previous group Work
-[Evomining Arsenolipidos], (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)
-[Evomining Natural products], (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf)
+[Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract),
+[Evomining Natural products] (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf),
 [Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)  
 
 ### Reviews on genome Mining
