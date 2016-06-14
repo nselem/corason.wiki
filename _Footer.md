@@ -1,1 +1,1 @@
-[[ Installation ]] [[Input files]] [[Examples]] 
+[[ Installation ]] | [[Biological Introduction]] |  [[Examples]] | [[Input files]] | [[To do list]] | [[Contact]]
