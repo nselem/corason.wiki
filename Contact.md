@@ -1,7 +1,7 @@
-[Evolution of metabolic diversity Lab] (http://www.langebio.cinvestav.mx/?pag=120)
+Evolution of metabolic diversity Lab [EvoDivMet](http://www.langebio.cinvestav.mx/?pag=120)
 
 [Nelly Sélem Mojica] (https://github.com/nselem)   
- Software developer and biology pipe-line
+Software developer and biology pipe-line  
 nelly.selem@cinvestav.mx 
 
 Pablo Cruz Morales  
