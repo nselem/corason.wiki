@@ -10,7 +10,7 @@ Data-Driven Documents
 - [[Output files]]
 - [[Examples]]
 - [[Installation ]]
-- [[Detail Tutorial]]
+- [[Detailed Tutorial]]
 - [[Flow Diagram]]
 - [[Software Links]]
 - [[Academic Links]]
