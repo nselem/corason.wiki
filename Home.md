@@ -1,7 +1,8 @@
 ## Welcome to the EvoDivMet wiki!
 [[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Cluster.png|alt=Clusters]]  
   
-This is the home of **CORASON-BGC** tool 
+**CORASON-BGC** tool 
+by Sélem Nelly and Cruz-Morales  
  
 Given a reference cluster CORASON is developed to help you find similar cluster to it and sort them phylogenetically colouring them according to its identity percentage. If exists a genomic core on clusters found, tree will be constructed according to this concatenated matrix, also a Report about enzyme core functionallity will be provided.
 
@@ -20,3 +21,8 @@ Look for the conserved proteins on this clusters (perl 2_OrthoGroups.pl)
 Align, shave and concatenate the core cluster proteins on a fasta file ready to MrBayes.
 Create a quick tree with the genomic core of clusters.
 Draw an SVG file of the hit-clusters sorted according to core genomic tree (3_Draw.pl)
+
+Links to previous group Work
+[Evomining Natural products] (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf)
+[Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)
+[Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)
