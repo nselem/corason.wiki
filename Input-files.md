@@ -2,6 +2,6 @@
 Corason uses RAST  
 [RAST] (http://rast.nmpdr.org/)
 
-# RAST Ids 
+# 2 RAST Ids 
 
 # 3 Query file
