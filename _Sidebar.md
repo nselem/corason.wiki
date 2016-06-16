@@ -1,4 +1,4 @@
-[[[http://148.247.230.39/newevomining/new/evomining_web/corason.svg|alt="D3js Logo"|height=300px|width=310px]]](http://148.247.230.39/newevomining/new/evomining_web/index.html)
+[[[http://148.247.230.39/newevomining/new/evomining_web/corason.svg|alt="D3js Logo"|height=200px|width=310px]]](http://148.247.230.39/newevomining/new/evomining_web/index.html)
 
 Data-Driven Documents
 ===============
