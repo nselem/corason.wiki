@@ -14,7 +14,7 @@ Given a reference cluster CORASON is developed to help you find similar cluster 
 CORASON outputs are SVG files, newick trees, and core functional report. 
 
 CORASON 
-![height=300px](http://148.247.230.39/newevomining/new/evomining_web/corason.svg)I will put some examples in here.
+![http://148.247.230.39/newevomining/new/evomining_web/corason.svg|alt="Corason Logo"|height=230px|width=310px](http://148.247.230.39/newevomining/new/evomining_web/corason.svg)I will put some examples in here.
 Reproducibility
 
 CORASON will help you to find similar clusters to a given one. Starting with a query-protein sequence that belongs to a query-cluster CORASON will find on an Bacterial genome database, other hit-clusters that contains an ortholog of the query-protein and in addition the genomic vicinity of this hit-clusters has at least another sequence similar to some sequence on the query-cluster. 
