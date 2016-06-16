@@ -1,7 +1,7 @@
 I will put some examples in here.
 # AroA
 - SVG
-[[http://148.247.230.39/newevomining/new/evomining_web/AroA.svg|alt="D3js Logo"|height=120px|width=310px]]
+[[http://148.247.230.39/newevomining/new/evomining_web/AroA.svg|alt="D3js Logo"|height=300px|width=800px]]
 - Tree
 
 -Report
