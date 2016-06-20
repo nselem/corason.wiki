@@ -11,7 +11,6 @@ Data-Driven Documents
 - [[Installation ]]
 - [[Tutorial]]
 - [[Examples]]
-- [[Detailed Tutorial]]
 - [[Flow Diagram]]
 - [[Software Links]]
 - [[Academic Links]]
