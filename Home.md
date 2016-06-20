@@ -1,7 +1,9 @@
 ## Welcome to the EvoDivMet wiki!
 [[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Cluster.png|alt=Clusters]]  
   
-**CORASON-BGC** tool  
+**CORASON-BGC** 
+### CORe Analysis of Syntenic Orthologs for priorize Natural Product-Biosynthetic Gene Cluster
+CORASON searchs for gene clusters
 by Sélem-Mojica Nelly and Cruz-Morales Pablo 
 - Installation 
  [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md)
