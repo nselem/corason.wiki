@@ -1,8 +1,8 @@
 
 ### To do list
-- [ ] Create a logo
-- [ ] Redirect process to a different folder so multiple runs can be performed without data mess
-- [ ] Write the tutorial
+- [1/4] Create a logo
+- [x] Redirect process to a different folder so multiple runs can be performed without data mess
+- [1/2] Write the tutorial
 - [ ] Write a myRast Docker file
 - [ ] Learn Docker-Apache to link with Evomining
-- [ ] Test with many users
+- [1/4] Test with many users
