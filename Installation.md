@@ -6,7 +6,7 @@
 
 Follow the steps, and type the commands into your terminal, do not type $.  
 
-### 0. Install docker engine
+### 1. Install docker engine
 CORASON runs on docker, if you have docker engine installed skip this step. This are Linux minimal docker installation guide, if you don't use Linux or you look for a detailed tutorial Linux/Windows/Mac on Docker engine installation please consult [Docker getting Starting] (https://docs.docker.com/linux/step_one/).  
 
 `$ curl -fsSL https://get.docker.com/ | sh `  
