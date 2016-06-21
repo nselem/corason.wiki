@@ -1,10 +1,10 @@
 ### EvoDivMet software
--Evomining
--CORASON
+-Evomining  
+-CORASON  
 
 ### CORASON is based on
-###[Docker](https://www.docker.com/)  
-###[Perl](https://www.perl.org/)  
+1. ###[Docker](https://www.docker.com/)  
+2. ###[Perl](https://www.perl.org/)  
 ###[Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi)  
 ###[MUSCLE](http://www.ebi.ac.uk/Tools/msa/muscle/)  
 ###[Gblocks](http://molevol.cmima.csic.es/castresana/Gblocks.html)  
