@@ -53,11 +53,13 @@ Use absolute paths, if you don’t know the path to your dir, place yourself on 
 once you finished all your queries exit the container
 `$ exit`  
 ### 2.4 Read your results ! 
-Outputs will be on /mypath/mydir/   
+Outputs will be on the new folder /mypath/mydir/query   
 - query.svg  SVG file with clusters similar to you query sorted phylogenetically  
 - query_Report   Functional cluster genomic core report.
 - *.tre Phylogenetic tree of the genomic cluster core.
 
+![Results.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Results.png)
+On this example query file was AroA.query and input directory was /home/mydir then output files are located on /home/mydir/AroA.  
 ### Links  
 Code and docker file located at:  
 [Code] (https://github.com/nselem/EvoDivMet  )  
