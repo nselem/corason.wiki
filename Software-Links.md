@@ -15,6 +15,9 @@ CORASON is written on perl and packaged on Docker.
 
 ###- [Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi)  
 ![LogoBlast](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Logo_Blast.png)  
+	
+BLAST finds regions of similarity between biological sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance. 
+
 
 ###- [MUSCLE](http://www.ebi.ac.uk/Tools/msa/muscle/) 
 ![LogoMuscle](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/muscle.png)  
