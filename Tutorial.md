@@ -21,8 +21,8 @@ CORASON Tutorial
 <table>
 <tr>
 <td> <b> Argument </b></td>
-<td> Default </td>
-<td> Description </td>
+<td> <b>Default </b></td>
+<td><b> Description</b> </td>
 </tr>
 
 <tr>
@@ -47,7 +47,7 @@ Columns: Job id\tGenome id\tOrganism name </td>
 
 <tr>
 <td>--e_value </td>
-<td>Default: 1E-15 (float) </td>
+<td> 1E-15 (float) </td>
 <td>E value. Minimal for a gene to be considered a hit </td>
 </tr>
 
@@ -59,40 +59,50 @@ Columns: Job id\tGenome id\tOrganism name </td>
 
 <tr>
 <td>--cluster_radio -c</td>
-<td> Default: 10 (Positive integer)</td>
+<td> 10 (Positive integer)</td>
 <td> Number of genes in the neighborhood to analize </td>
 </tr>
 
 <tr>
 <td> --e_cluster</td>
-<td> </td>
-<td> </td>
+<td> 1E-3 (float) </td>
+<td>  e-value for sequences from reference cluster, values above it will be colored</td>
 </tr>
 
 <tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td> --e_core </td>
+<td> 1E-3 (float)</td>
+<td> e-value for Best Bidirectional Hits used to cunstruct genomic core from clusters </td>
 </tr>
-</table>
-            .
 
-       .
+<tr>
+<td> --list </td>
+<td> ls GENOME/*.faa </td>
+<td> (string separated by "," or ":". 
+       Example 1,2,4:6 produce a search on genomes 1,2,4,5,6)
+                        Leaving this option empty will conduce to search on all genomes in GENOME directory </td>
+</tr>
 
-             Default: 1E-3 (float)  e-value for sequences from reference cluster, values above it will be colored. 
+<tr>
+<td>--rescale,r </td>
+<td> 85000 (integer)</td>
+<td>Increasing this number will show a bigger cluster region with smaller genes. </td>
+</tr>
 
-  --e_core              Default: 1E-3 (float) e-value for Best Bidirectional Hits used to cunstruct genomic core from clusters.
+<tr>
+<td> --verbose,v</td>
+<td> 0 </td>
+<td> If you would like to read more output from scripts. 
+     Most of the time only useful if you would like script debugging</td>
+</tr>
+<tr>
+<td> --help,h</td>
+<td> 0 </td>
+<td> Short help about arguments. </td>
+</tr>
+</table>             .
 
-  --list                Default: GENOME/*.faa (string separated by "," or ":". 
-                        Example 1,2,4:6 produce a search on genomes 1,2,4,5,6)
-                        Leaving this option empty will conduce to search on all genomes in GENOME directory.
-
-  --rescale,r           Default: 85000 (integer) Increasing this number will show a bigger cluster region with smaller genes.
- 
-  --verbose,v           If you would like to read more output from scripts. 
-                        Most of the time only useful if you would like script debugging.
-
-Remarks:
+****Remarks:****
 For float values (as e_value, e_core etc) 0.001 will work, but .001 won't do it.
 
 
