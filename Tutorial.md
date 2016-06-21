@@ -20,29 +20,66 @@ CORASON Tutorial
 
 <table>
 <tr>
-<td>
- --rast_ids 
-</td>
-<td>
-           Required (No Default)</td>
-</tr> 
+<td> <b> Argument </b></td>
+<td> Default </td>
+<td> Description </td>
+</tr>
+
 <tr>
-<td>RAST ids</td>
-<td> tab-separated table</td>
-<td> From Rast: Job id\tGenome id\tOrganism name </td>
+<td> --rast_ids </td>
+<td>          Required (No Default)</td>
+<td>RAST ids tab-separated table  
+Columns: Job id\tGenome id\tOrganism name </td>
+</tr>
+<tr>
+<td>--queryfile,-q </td>
+<td>Required (No default) </td>
+<td> Aminoacid sequence on fasta file</td>
+</tr>
+
+
+<tr>
+<td>--special_org,-s </td>
+<td>Required (No default) </td>
+<td>Job Id (from RAST) for the cluster where your query belongs </td>
+</tr>
+
+
+<tr>
+<td>--e_value </td>
+<td>Default: 1E-15 (float) </td>
+<td>E value. Minimal for a gene to be considered a hit </td>
+</tr>
+
+<tr>
+<td>--bitscore,-b</td>
+<td>Default: 0 (Positive integer) </td>
+<td> After one run look into file .BLAST.pre to be more restrictive on hits</td>
+</tr>
+
+<tr>
+<td>--cluster_radio -c</td>
+<td> Default: 10 (Positive integer)</td>
+<td> Number of genes in the neighborhood to analize </td>
+</tr>
+
+<tr>
+<td> --e_cluster</td>
+<td> </td>
+<td> </td>
+</tr>
+
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
 </tr>
 </table>
-  **--queryfile,-q**        Required (No default)   Your aminoacid sequence on fasta file.
+            .
 
-  **--special_org,-s**      Required (No default)   Job Id (from RAST) for the cluster where your query belongs. 
+       .
 
-  **--e_value**             Default: 1E-15 (float)  E value. Minimal for a gene to be considered a hit.
-
-  --bitscore,-b         Default: 0 (Positive integer) After one run look into file .BLAST.pre to be more restrictive on hits.
-
-  --cluster_radio -c    Default: 10 (Positive integer) Number of genes in the neighborhood to analize.
-
-  --e_cluster           Default: 1E-3 (float)  e-value for sequences from reference cluster, values above it will be colored. 
+             Default: 1E-3 (float)  e-value for sequences from reference cluster, values above it will be colored. 
 
   --e_core              Default: 1E-3 (float) e-value for Best Bidirectional Hits used to cunstruct genomic core from clusters.
 
