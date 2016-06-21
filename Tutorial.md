@@ -17,8 +17,21 @@ CORASON Tutorial
         <td width="25%">Calendar View<br><a href="http://bl.ocks.org/mbostock/4063318"><img width="133" src="http://d3js.org/ex/calendar.png"></a></td>
     </tr>
 </table>
-  **--rast_ids **           Required (No Default)   RAST ids tab-separated table. From Rast: Job id\tGenome id\tOrganism name.
 
+<table>
+<tr>
+<td>
+ --rast_ids 
+</td>
+<td>
+           Required (No Default)</td>
+</tr> 
+<tr>
+<td>RAST ids</td>
+<td> tab-separated table</td>
+<td> From Rast: Job id\tGenome id\tOrganism name </td>
+</tr>
+</table>
   **--queryfile,-q**        Required (No default)   Your aminoacid sequence on fasta file.
 
   **--special_org,-s**      Required (No default)   Job Id (from RAST) for the cluster where your query belongs. 
