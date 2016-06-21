@@ -27,7 +27,8 @@ Test your docker engine with the command:
 #####Important  
 `docker pull ` may be slow depending on your internet connection, because nselem/evodivmet docker-image is being downloaded, its only this time won’t happen again.
 
-### 2 Set your database  
+### 2 Run CORASON
+#### 2.1 Set your database  
 Create an empty directory that contains your [[Input Files]]: RAST-genome data base, Rast_Ids file and file.query  
 `$ mkdir mydir`  
 place inside my dir your files:  
@@ -36,7 +37,7 @@ GENOMES    (dir)
 RAST_IDs   (tab separated file)  
 file.query (aminoacid fasta file) Save as many queries as you wish to process.  
 
-### 2.1 Run your docker nselem/evodivmet image  
+### 2.2 Run your docker nselem/evodivmet image  
 
 `$ docker run -i -t -v /mypath/mydir:/usr/src/CORASON  nselem/evodivmet /bin/bash`
 
@@ -46,13 +47,16 @@ Use absolute paths, if you don’t know the path to your dir, place yourself on 
 **/usr/src/CORASON** is fixed at the docker images, you should always use this name.  
 
 
-### 2.2 Run CORASON inside your docker  
+### 2.3 Run CORASON inside your docker  
 
 `$ corason.pl -q 1308.query -rast_ids RAST.IDs -s 326020`
 once you finished all your queries exit the container
 `$ exit`  
-### 2.3 Read your results !  
-query.svg query_Report *.tre will be on /mypath/mydir/  
+### 2.4 Read your results ! 
+Outputs will be on /mypath/mydir/   
+- query.svg  SVG file with clusters similar to you query sorted phylogenetically  
+- query_Report   Functional cluster genomic core report.
+- *.tre Phylogenetic tree of the genomic cluster core.
 
 ### Links  
 Code and docker file located at:  
@@ -62,4 +66,4 @@ Code and docker file located at:
 ### curl installation
 - `$ which curl`
 - `$ sudo apt-get update`
--  `$ sudo apt-get install curl`
+- `$ sudo apt-get install curl`
