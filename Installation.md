@@ -21,7 +21,7 @@ You may need to restart your computer and not just log out from your session in 
 Test your docker engine with the command:  
 `$ docker run hello-world`  
 
-###1 Download CORASON images from DockerHub
+###1 Download CORASON image from DockerHub
 `$ docker pull nselem/evodivmet:latest  `  
 
 #####Important  
