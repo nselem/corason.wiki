@@ -3,10 +3,12 @@
   
 **CORASON-BGC** 
 ### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
-CORASON is a visual tool that searches for gene clusters similar to a given one, if exists a genomic core on this clusters CORASON finds it and sort them phylogenetically according to its core.   
-by Sélem-Mojica Nelly and Cruz-Morales Pablo 
-- Installation  
-Please consult [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md)
+by Cruz-Morales Pablo and Sélem-Mojica Nelly  
+
+CORASON is a visual tool that searches for gene clusters similar to a given one, if exists a genomic core on this clusters CORASON finds it and sort them phylogenetically according to its core. CORASON outputs are SVG files, newick trees, and core functional report. 
+
+- Usage 
+Please consult [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md) and [[Tutorial]]  
 - Introduction  
 Given a reference cluster CORASON helps you find similar clusters colouring them according to its identity percentage. If exists a genomic core on this clusters a phylogenetic tree will be constructed according to its concatenated aminoacid matrix, finally a report about enzyme core functionality will be provided.
 
@@ -21,10 +23,8 @@ Align, shave and concatenate the core cluster proteins on a fasta file ready to 
 Create a quick tree with the genomic core of clusters.
 Draw an SVG file of the hit-clusters sorted according to core genomic tree (3_Draw.pl)
 
-- Description  
-CORASON outputs are SVG files, newick trees, and core functional report. 
 
-- [[Tutorial]]  
+
 
 ### Previous EvoDivMet work
 [Evomining] (http://148.247.230.39/newevomining/new/evomining_web/index.html),
