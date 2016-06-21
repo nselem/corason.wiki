@@ -1,5 +1,5 @@
 ## Welcome to the EvoDivMet wiki!
-Poner Figura
+
 [[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/ClusterDesD.png]]  
   
 #**CORASON-BGC** 
