@@ -3,18 +3,17 @@
 (If you have docker engine skip this step)  
 `$ curl -fsSL https://get.docker.com/ | sh `  
 *if you don’t have curl search on this document curl installation  
-
-*This step may be before hello-world  
-     `sudo usermod -aG docker your-user`
+Then type:  
+    `sudo usermod -aG docker your-user`
 
 ###### Important step:  
-Log out from your ubuntu session (restart the machine)  and get back in into your user session before the next step
-You may need to restart your computer, not just log out your session in order to changes to take effect.
+Log out from your ubuntu session (restart your machine) and get back in into your user session before the next step.
+You may need to restart your computer and not just log out from your session in order to changes to take effect.
 
-Test your docker engine with:  
+Test your docker engine with the command:  
 `$ docker run hello-world`  
 
-This are Linux minimal docker installation guide, for a detailed tutorial Linux/Windows/Mac installation Docker engine please consult [Docker getting Starting] (https://docs.docker.com/linux/step_one/).
+This are Linux minimal docker installation guide, for a detailed tutorial Linux/Windows/Mac on Docker engine installation please consult [Docker getting Starting] (https://docs.docker.com/linux/step_one/).
 
 ### 1 Set your database  
 Create an empty directory that contains your RAST-genome data base, your Rast_Ids file and your query.
@@ -23,6 +22,7 @@ place inside my dir your files:
 GENOMES    (dir)
 RAST_IDs   (tab separated file)
 file.query (aminoacid fasta file)  Save as many queries as you wish to process.
+[[Input Files]]
 
 ### 2. Run your docker nselem/evodivmet image  
 
