@@ -16,9 +16,8 @@ Corason is a tool to prioritize how
 CORASON may be used after EvoMining, once detected an expantion on central pathways that 
 # Evomining
 ### Previous EvoDivMet work
-![EvoMiningTree](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/EvominingTree.png)
 [Evomining] (http://148.247.230.39/newevomining/new/evomining_web/index.html),
-
+[[[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/EvominingTree.png|alt="EvoMiningTree"|height=230px|width=310px]]](http://148.247.230.39/newevomining/new/evomining_web/index.html)
 
 ### EvoDivMet work on genome mining  
 [Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)  
