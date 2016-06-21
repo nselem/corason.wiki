@@ -1,8 +1,8 @@
 ## Welcome to the EvoDivMet wiki!
 [[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Cluster.png|alt=Clusters]]  
   
-**CORASON-BGC** 
-### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
+#**CORASON-BGC** 
+#### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
 by Cruz-Morales Pablo and Sélem-Mojica Nelly  
 
 CORASON is a visual tool that searches for gene clusters similar to a given one, if exists a genomic core on this clusters CORASON finds it and sort them phylogenetically according to its core. CORASON outputs are SVG files, newick trees, and core functional report. 
@@ -12,15 +12,14 @@ Please consult [Installation guide] (https://github.com/nselem/EvoDivMet/blob/ma
 - Introduction  
 Given a reference cluster CORASON helps you find similar clusters colouring them according to its identity percentage. Starting with a query protein sequence that belongs to a query-cluster CORASON will find on a Bacterial genome database, hit-clusters with an ortholog of the query-protein and that in addition, this hit-clusters contains at least another sequence with an ortholog on the query-cluster. If exists a genomic core of hit-clusters its sequences will be concatenated and a phylogenetic tree will be constructed according to this aminoacid matrix, finally a report about enzyme core functionality will be provided.
 
+Corason is a tool to prioritize how 
+CORASON may be used after EvoMining, once detected an expantion on central pathways that 
+# Evomining
 ### Previous EvoDivMet work
 [Evomining] (http://148.247.230.39/newevomining/new/evomining_web/index.html),
 
-CORASON 
-![http://148.247.230.39/newevomining/new/evomining_web/corason.svg|alt="Corason Logo"|height=230px|width=310px](http://148.247.230.39/newevomining/new/evomining_web/corason.svg)I will put some examples in here.
-Reproducibility
 
-
-- Links to previous group Work
+### EvoDivMet work on genome mining  
 [Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract),
 [Evomining Natural products] (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf),
 [Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)  
