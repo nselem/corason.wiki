@@ -31,9 +31,9 @@ Test your docker engine with the command:
 Create an empty directory that contains your [[Input Files]]: RAST-genome data base, Rast_Ids file and file.query  
 `$ mkdir mydir`  
 place inside my dir your files:  
-GENOMES    (dir)
-RAST_IDs   (tab separated file)
-file.query (aminoacid fasta file)  Save as many queries as you wish to process.
+GENOMES    (dir)  
+RAST_IDs   (tab separated file)  
+file.query (aminoacid fasta file) Save as many queries as you wish to process.  
 
 ### 2.1 Run your docker nselem/evodivmet image  
 
