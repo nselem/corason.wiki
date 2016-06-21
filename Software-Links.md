@@ -8,9 +8,8 @@ CORASON is written on perl and packaged on Docker.
 ###- [Perl](https://www.perl.org/)  
 ![PerlLogo](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/PerlLogo.png)
 
-###- [Docker](https://www.docker.com/)  
-![LogoDocker](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Logo_Docker.png)  
-Docker is a software containerization platform that guarantees reproducibility. Docker containers wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries – anything that can be installed on a server. This allows that the software will always run the same, regardless of its environment.  
+###-![LogoDocker](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Logo_Docker.png)  
+ [Docker](https://www.docker.com/) is a software containerization platform that guarantees reproducibility. Docker containers wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries – anything that can be installed on a server. This allows that the software will always run the same, regardless of its environment.  
 
 
 ###- [Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi)  
