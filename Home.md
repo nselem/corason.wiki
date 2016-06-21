@@ -22,8 +22,7 @@ CORASON may be used to identify variations on natural products, after EvoMining,
 [[[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/EvominingTree.png|alt="EvoMiningTree"]]](http://148.247.230.39/newevomining/new/evomining_web/index.html)
 
 ### EvoDivMet work on genome mining  
-[Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)  
-[Evomining Natural products] (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf)  
+[EvoMining: biosynthetic gene clusters allows discovery of arseno-organic metabolites] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)   
 [Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)   
 
 ### Reviews on genome Mining
