@@ -5,8 +5,8 @@
 ### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
 CORASON is a visual tool that searches for gene clusters similar to a given one, if exists a genomic core on this clusters CORASON finds it and sort them phylogenetically according to its core.   
 by Sélem-Mojica Nelly and Cruz-Morales Pablo 
-- Installation 
- [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md)
+- Installation  
+Please consult [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md)
 - Introduction  
 Given a reference cluster CORASON helps you find similar clusters colouring them according to its identity percentage. If exists a genomic core on this clusters a phylogenetic tree will be constructed according to its concatenated aminoacid matrix, finally a report about enzyme core functionality will be provided.
 
