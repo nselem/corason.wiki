@@ -7,7 +7,7 @@ Execute ClusterTools
 - [[Examples]]
 CORASON Tutorial
 
-**$ corason.pl** -rast_ids rastIds -q query -s special_org [-hv] [-e_value query_evalue] [-c number_of_genes_on_cluster] [-b bit_score] [-e_cluster cluster_e_value] [-e_core core_e_value] [-l genome_selected] [-rescale number]
+`**$ corason.pl** -rast_ids rastIds -q query -s special_org [-hv] [-e_value query_evalue] [-c number_of_genes_on_cluster] [-b bit_score] [-e_cluster cluster_e_value] [-e_core core_e_value] [-l genome_selected] [-rescale number] `
 
 <table>
     <tr valign="top">
