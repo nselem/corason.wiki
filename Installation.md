@@ -1,6 +1,14 @@
-## Installation guide
+## CORASON Installation guide
+
+  0.Install docker engine  
+  1.Download nselem/evodivmet docker-image
+  2.Run CORASON  
+
+Follow the steps, and type the commands into your terminal, do not type $.
+
 ### 0. Install docker engine
-(If you have docker engine skip this step)  
+CORASON runs on docker, if you have docker engine installed skip this step. This are Linux minimal docker installation guide, if you don't use Linux or you look for a detailed tutorial Linux/Windows/Mac on Docker engine installation please consult [Docker getting Starting] (https://docs.docker.com/linux/step_one/).  
+
 `$ curl -fsSL https://get.docker.com/ | sh `  
 *if you don’t have curl search on this document curl installation  
 Then type:  
@@ -13,18 +21,21 @@ You may need to restart your computer and not just log out from your session in 
 Test your docker engine with the command:  
 `$ docker run hello-world`  
 
-This are Linux minimal docker installation guide, for a detailed tutorial Linux/Windows/Mac on Docker engine installation please consult [Docker getting Starting] (https://docs.docker.com/linux/step_one/).
+###1 Download CORASON images from DockerHub
+`$ docker pull nselem/evodivmet:latest  `  
 
-### 1 Set your database  
-Create an empty directory that contains your RAST-genome data base, your Rast_Ids file and your query.
+#####Important  
+`docker pull ` may be slow depending on your internet connection, because nselem/evodivmet docker-image is being downloaded, its only this time won’t happen again.
+
+### 2 Set your database  
+Create an empty directory that contains your [[Input Files]]: RAST-genome data base, Rast_Ids file and file.query.
 `$ mkdir mydir`
 place inside my dir your files:  
 GENOMES    (dir)
 RAST_IDs   (tab separated file)
 file.query (aminoacid fasta file)  Save as many queries as you wish to process.
-[[Input Files]]
 
-### 2. Run your docker nselem/evodivmet image  
+### 2.1 Run your docker nselem/evodivmet image  
 
 `$ docker run -i -t -v /mypath/mydir:/usr/src/CORASON  nselem/evodivmet /bin/bash`
 
@@ -33,19 +44,19 @@ Use absolute path to your dir, if you don’t know the path you can place yorsel
 `$ pwd`
 /usr/src/CORASON is fixed at the docker images, you should always use this name.  
 
-#####Important  
-First time you perform `docker run ` will be very slow because docker image is being downloaded, its only first time won’t happen again.
 
-### 3. Run CORASON inside your docker  
+### 2.2 Run CORASON inside your docker  
 
-`corason.pl -q 1308.query -rast_ids RAST.IDs -s 326020`
-
-### 4. Read your results !  
+`$ corason.pl -q 1308.query -rast_ids RAST.IDs -s 326020`
+once you finished all your queries exit the container
+`$ exit`  
+### 2.3 Read your results !  
 query.svg query_Report *.tre will be on /mypath/mydir/  
 
 ### Links  
-Code and docker file located at:
-https://github.com/nselem/EvoDivMet
+Code and docker file located at:  
+[Code] (https://github.com/nselem/EvoDivMet  )  
+[Docker] (https://hub.docker.com/r/nselem/evodivmet/  )  
 
 ### curl installation
 - `$ which curl`
