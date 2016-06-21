@@ -1,6 +1,6 @@
 ## Welcome to the EvoDivMet wiki!
 Poner Figura
-[[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Cluster.png]]  
+[[https://github.com/nselem/EvoDivMet/blob/master/IMAGES/ClusterDesD.png]]  
   
 #**CORASON-BGC** 
 #### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
