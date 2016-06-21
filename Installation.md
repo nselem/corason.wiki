@@ -39,8 +39,8 @@ file.query (aminoacid fasta file) Save as many queries as you wish to process.
 
 `$ docker run -i -t -v /mypath/mydir:/usr/src/CORASON  nselem/evodivmet /bin/bash`
 
-**/mypath/mydir/** is your local directory were you store your inputs, can have any name you give.  
-Use absolute path to your dir, if you don’t know the path you can place yourself on you directory and ask on the terminal  
+**/mypath/mydir/** is your local directory were you store your inputs, can have any name you choose.  
+Use absolute paths, if you don’t know the path to your dir, place yourself on your directory and type on the terminal  
 `$ pwd`  
 **/usr/src/CORASON** is fixed at the docker images, you should always use this name.  
 
