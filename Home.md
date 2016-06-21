@@ -20,11 +20,11 @@ CORASON may be used after EvoMining, once detected an expantion on central pathw
 
 
 ### EvoDivMet work on genome mining  
-[Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract),
-[Evomining Natural products] (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf),
-[Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)  
+[Evomining Arsenolipidos] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)  
+[Evomining Natural products] (http://www.smbb.com.mx/congresos%20smbb/cancun13/TRABAJOS/GIM/SecondaryMetabolitesProduction/GIMIII0925.pdf)  
+[Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)   
 
 ### Reviews on genome Mining
-[Ziemert et al, June 2016] (http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract), 
-[Marnix & Fischbach, 2015] (http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html),
-[The Secondary Metabolite Bioinformatics Portal] (http://www.secondarymetabolites.org/mining/)
+[Ziemert et al, June 2016] (http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract)  
+[Marnix & Fischbach, 2015] (http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)  
+[The Secondary Metabolite Bioinformatics Portal] (http://www.secondarymetabolites.org/mining/)  
