@@ -7,7 +7,5 @@ nelly.selem@cinvestav.mx
 Pablo Cruz Morales  
 Biology pipe line main designer
 
-Francisco Barona-Gomez  
-EvoDivMet Laboratory head leader
 
 Srain ?
