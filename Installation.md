@@ -49,13 +49,13 @@ Use absolute paths, if you don’t know the path to your dir, place yourself on 
 
 ### 2.3 Run CORASON inside your docker  
 
-`$ corason.pl -q DesC.query -rast_ids RAST_CORASON -s 242137`
+`$ corason.pl -q yourquery.query -rast_ids yourRAST.IDs -s yourSpecialOrg`
 once you finished all your queries exit the container  
 `$ exit`  
 ### 2.4 Read your results ! 
-Outputs will be on the new folder /mypath/mydir/query   
-- query.svg  SVG file with clusters similar to you query sorted phylogenetically  
-- query_Report   Functional cluster genomic core report.
+Outputs will be on the new folder /mypath/mydir/yourquery   
+- yourquery.svg  SVG file with clusters similar to you query sorted phylogenetically  
+- yourquery_Report   Functional cluster genomic core report.
 - *.tre Phylogenetic tree of the genomic cluster core.
 
 ![Results.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Results.png)  
