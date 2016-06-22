@@ -6,9 +6,8 @@
   On CORASON docker has been used to construct a minimal linux where CORASON dependencies were properly installed, that way, end users doesn't have to deal with installation issues. The only installation will be Docker engine, but once installed there are many images constructed on the DockerHub that bioinformaticists may found useful.
   
 
-
-- [Perl]  (https://www.perl.org/)  
-  Perl is a programming language widely used in bioinformatics  
+### Perl
+[Perl]  (https://www.perl.org/) is a programming language widely used in bioinformatics  
  
   CORASON output contains an SVG file, SVG stands for scalable vector graphics. SVG files are scalable, high quality figures, that never loose resolution. SVG images can be created and edited with any text editor. All major modern web browsers—including Mozilla Firefox, Internet Explorer, Google Chrome, Opera, Safari, and Microsoft Edge—have at least some degree of SVG rendering support.
 
