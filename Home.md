@@ -6,7 +6,7 @@
 #### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
 by Cruz-Morales Pablo and Sélem-Mojica Nelly  
 
-CORASON is a visual tool that searches for gene clusters similar to a given one, if exists a genomic core on this clusters CORASON finds it and sort them phylogenetically according to its core. CORASON outputs are SVG files, newick trees, and core functional report. 
+CORASON is a visual tool that searches for gene clusters similar to a given one, if these clusters have a genomic core, CORASON sorts them phylogenetically according to it. CORASON outputs are newick trees, a core functional report and SVG files, which among being scalable graphics, also allows to display metadata such as gene function and genome coordinates facilitating genomic analysis.  
 
 - Usage  
 Please consult [Installation guide] (https://github.com/nselem/EvoDivMet/blob/master/README.md) and [[Tutorial]]  
