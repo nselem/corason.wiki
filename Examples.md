@@ -3,8 +3,8 @@
 
 <table>
     <tr valign="top">
-        <td width="50%">SVG<br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img width="300" height="300" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
-        <td width="50%"><b>Tree</b><br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"><img width="133" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"></a></td>
+        <td width="50%">SVG<br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img width="400" height="400" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
+        <td width="50%"><b>Tree</b><br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"><img width="400" height="400" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"></a></td>
 </tr>
 </table>
 
