@@ -1,4 +1,5 @@
-Flow chart
+Flow chart  
+![CORASONflow](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/CORASONFlow.png)
 
 CORASON will do for you the following steps:  
 - Look for clusters with an homolog of your protein query (1_Context_text.pl)  
