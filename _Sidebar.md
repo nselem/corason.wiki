@@ -12,7 +12,6 @@ Data-Driven Documents
 - [[Tutorial]]
 - [[Examples]]
 - [[Flow Diagram]]
-- [[Software Links]]
 - [[Academic Links]]
 - [[Contact]]
 - [[To do list]]
