@@ -16,25 +16,22 @@
   [perl SVG] (http://perlmaven.com/scalable-vector-graphics-with-perl) introduction at perl Maven  
   [SVG ] http://www.w3schools.com/svg/ tutorial at W3 schools
 
-- [blast] (https://blast.ncbi.nlm.nih.gov/Blast.cgi) 
-###- [Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi)  
-	
-BLAST finds regions of similarity between biological sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance. 
+### BLAST
+ [Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi)  finds regions of similarity between biological sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance. 
 
 
-- [muscle] (http://www.drive5.com/muscle/)
-  Sequence alignment tool, MUSCLE stands for MUltiple Sequence Comparison by Log- Expectation.
+### MUSCLE  
+ [MUSCLE] (http://www.drive5.com/muscle/)  stands for MUltiple Sequence Comparison by Log- Expectation. is a  Sequence alignment tool,
   
-- [Gblocks] (http://molevol.cmima.csic.es/castresana/Gblocks.html)
+### Gblocks  
+[Gblocks] (http://molevol.cmima.csic.es/castresana/Gblocks.html)
 
-- [quicktree] (http://www.sanger.ac.uk/science/tools/quicktree)
+### Quicktree  
+ [quicktree] (http://www.sanger.ac.uk/science/tools/quicktree)
 
+### Newick Utilities  
 - [newick tools] (http://cegg.unige.ch/newick_utils)
 
+### RAST  
+[RAST](http://rast.nmpdr.org/)  Rapid annotation using subsystems technology.  
 
-
-
-###- [RAST](m)  
-
-
-Core Cluster
