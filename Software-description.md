@@ -1,4 +1,4 @@
-** CORASON ** was developed on Perl, uses blastp to find similar sequences, muscle to align them and Gblocks to keep only informative regions. 
+**CORASON** was developed on Perl, uses blastp to find similar sequenceson a Bacteria database, muscle to align them and Gblocks to keep only informative regions. 
 
 ### Docker  
 [Docker] (https://www.docker.com/) is a software containerization platform that guarantees reproducibility. Docker containers wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries – anything that can be installed on a server. This allows that the software will always run the same, regardless of its environment.  
