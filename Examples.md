@@ -1,10 +1,13 @@
-# AroA
-**$ corason.pl** -rast_ids rastIds -q query -s special_org [-hv] [-e_value query_evalue] [-c number_of_genes_on_cluster] [-b bit_score] [-e_cluster cluster_e_value] [-e_core core_e_value] [-l genome_selected] [-rescale number]
+# Examples
+`$ corason.pl -rast_ids rastIds -q query -s special_org `
 
+## DesD 
+# query DesD.query Special Org (Streptomyces coelicolor) 
+  Optional arguments: Default
 <table>
     <tr valign="top">
-        <td width="50%">SVG<br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img width="400" height="400" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
-        <td width="50%"><b>Tree</b><br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"><img width="400" height="400" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"></a></td>
+        <td width="50%"><b>Main Hits Tree</b><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img width="400" height="400" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
+        <td width="50%"><b>Clusters</b><br><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"><img width="400" height="400" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"></a></td>
 </tr>
 </table>
 
