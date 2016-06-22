@@ -1,16 +1,9 @@
 
 ### Docker  
-[Docker] (https://www.docker.com/) Defines itself as an open platform for distributed applications for developers and sysadmins.   
+[Docker] (https://www.docker.com/) is a software containerization platform that guarantees reproducibility. Docker containers wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries – anything that can be installed on a server. This allows that the software will always run the same, regardless of its environment.  
+. Docker is an open platform for distribute applications created for developers and sysadmins. Among docker advantages are reproducibility and compatibility on practically every machine.
 
   On CORASON docker has been used to construct a minimal linux where CORASON dependencies were properly installed, that way, end users doesn't have to deal with installation issues. The only installation will be Docker engine, but once installed there are many images constructed on the DockerHub that bioinformaticists may found useful.
-
- Among docker advantages are reproducibility and compatibility on practically every machine.
-
-
-
-  
- [Docker](https://www.docker.com/) is a software containerization platform that guarantees reproducibility. Docker containers wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries – anything that can be installed on a server. This allows that the software will always run the same, regardless of its environment.  
-
   
 
 
