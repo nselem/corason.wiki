@@ -32,7 +32,7 @@ Test your docker engine with the command:
 Create an empty directory that contains your [[Input Files]]: RAST-genome data base, Rast_Ids file and file.query  
 `$ mkdir mydir`  
 place inside my dir your files:  
-![mydir.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/mydir.png)  
+![mydir.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/mydir3.png)  
 GENOMES    (dir)  
 RAST_IDs   (tab separated file)  
 file.query (aminoacid fasta file) Save as many queries as you wish to process.  
@@ -49,17 +49,17 @@ Use absolute paths, if you don’t know the path to your dir, place yourself on 
 
 ### 2.3 Run CORASON inside your docker  
 
-`$ corason.pl -q yourquery.query -rast_ids yourRAST.IDs -s yourSpecialOrg`
+`$ corason.pl -q yourquery.query -rast_ids yourRAST.Ids -s yourspecial_org`
 once you finished all your queries exit the container  
 `$ exit`  
 ### 2.4 Read your results ! 
-Outputs will be on the new folder /mypath/mydir/yourquery   
-- yourquery.svg  SVG file with clusters similar to you query sorted phylogenetically  
-- yourquery_Report   Functional cluster genomic core report.
+Outputs will be on the new folder /mypath/mydir/query   
+- query.svg  SVG file with clusters similar to you query sorted phylogenetically  
+- query_Report   Functional cluster genomic core report.
 - *.tre Phylogenetic tree of the genomic cluster core.
 
-![Results.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/Results.png)  
-On this example query file was DesC.query and input directory was /home/mydir, output files are located on /home/mydir/DesC  
+![Results.png](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/yourquery2.png)  
+On this example query file was yourquery.query and input directory was /home/mydir, output files are located on /home/mydir/yourquery  
 ### Links  
 Code and docker file located at:  
 [Code] (https://github.com/nselem/EvoDivMet  )  
