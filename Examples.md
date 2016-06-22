@@ -6,7 +6,7 @@
   Optional arguments: Default
 <table>
     <tr valign="top">
-        <td width="50%"><b>Main Hits Tree</b><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
+        <td width="50%"><b>Main Hits Tree</b><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img width="50%" height="50%"src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
         <td width="50%"><b>Clusters</b><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"><img src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"></a></td>
 </tr>
 </table>
