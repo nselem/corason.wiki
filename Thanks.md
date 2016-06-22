@@ -4,4 +4,4 @@ We would like to thank:
 
 -Software Carpentry team for introduce docker which allow us to distribute our software.  
 
--Veronica Suaste and Daniel Díaz for their code-contributions.
+-Veronica Suaste and Daniel Díaz for their code contributions.
