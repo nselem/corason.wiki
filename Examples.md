@@ -2,8 +2,8 @@
 `$ corason.pl -rast_ids rastIds -q query -s special_org `
 
 ## DesD 
-# query DesD.query Special Org (Streptomyces coelicolor) 
-  Optional arguments: Default
+query DesD.query Special Org (Streptomyces coelicolor)  
+Optional arguments: Default
 <table>
     <tr valign="top">
         <td width="50%"><b>Main Hits Tree</b><a href="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"><img width="500" height="500"src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
