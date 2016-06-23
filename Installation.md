@@ -12,7 +12,7 @@ CORASON runs on docker, if you have docker engine installed skip this step. This
 `$ curl -fsSL https://get.docker.com/ | sh `  
 *if you don’t have curl search on this document curl installation  
 Then type:  
-    `$ sudo usermod -aG docker your-user`
+    `$ sudo usermod -aG docker your-user`  
 Remember to substitute your-user with your user name 
 Example: nsm@Leia  
 User: nsm  
