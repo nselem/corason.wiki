@@ -13,7 +13,9 @@ CORASON runs on docker, if you have docker engine installed skip this step. This
 *if you don’t have curl search on this document curl installation  
 Then type:  
     `$ sudo usermod -aG docker your-user`
-
+Remember to substitute your-user with your user name 
+Example: nsm@Leia  
+User: nsm  
 ###### Important step:  
 Log out from your ubuntu session (restart your machine) and get back in into your user session before the next step.
 You may need to restart your computer and not just log out from your session in order to changes to take effect.
