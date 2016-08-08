@@ -11,10 +11,10 @@ CORASON Tutorial
 
 <table>
     <tr valign="top">
-        <td width="25%">DesD<br><a href="http://bl.ocks.org/mbostock/4061502"><img width="133" src="http://d3js.org/ex/box.png"></a></td>
-        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063269"><img width="133" src="http://d3js.org/ex/bubble.png"></a></td>
-        <td width="25%">DesD reduced<br><a href="http://bl.ocks.org/mbostock/4061961"><img width="133" src="http://d3js.org/ex/bullet.png"></a></td>
-        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063318"><img width="133" src="http://d3js.org/ex/calendar.png"></a></td>
+        <td width="25%">DesD<br><a href="http://bl.ocks.org/mbostock/4061502"><img width="133" src=""></a></td>
+        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063269"><img width="133" src=""></a></td>
+        <td width="25%">DesD reduced<br><a href="http://bl.ocks.org/mbostock/4061961"><img width="133" src=""></a></td>
+        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063318"><img width="133" src=""></a></td>
     </tr>
 </table>
 
