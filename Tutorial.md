@@ -11,10 +11,10 @@ CORASON Tutorial
 
 <table>
     <tr valign="top">
-        <td width="25%">DesD<br><a href="http://bl.ocks.org/mbostock/4061502"><img width="133" src=""></a></td>
-        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063269"><img width="133" src=""></a></td>
-        <td width="25%">DesD reduced<br><a href="http://bl.ocks.org/mbostock/4061961"><img width="133" src=""></a></td>
-        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063318"><img width="133" src=""></a></td>
+        <td width="25%">DesD<br><a href="http://bl.ocks.org/mbostock/4061502"><img width="133" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_PrincipalHits.svg"></a></td>
+        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063269"><img width="133" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesDFull.svg"></a></td>
+        <td width="25%">DesD reduced<br><a href="http://bl.ocks.org/mbostock/4061961"><img width="133" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD_BGC.svg"></a></td>
+        <td width="25%"> <br><a href="http://bl.ocks.org/mbostock/4063318"><img width="133" src="http://148.247.230.39/newevomining/new/evomining_web/CORASON/DesD.svg"></a></td>
     </tr>
 </table>
 
