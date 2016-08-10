@@ -1,4 +1,4 @@
-docker myRast   
+docker [myRAST](https://github.com/nselem/myrast)  
 docker Orthocore  
 docker EvoMining  
 docker CORASON  
