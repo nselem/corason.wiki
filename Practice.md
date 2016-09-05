@@ -1,8 +1,8 @@
 # Taller Mérida  
 
 ## 1. Ensamblar genomas  
-[Patric](https://www.patricbrc.org/portal/portal/patric/Home)
-La plataforma Patric permite realizar ensamblado de genomas on line. Además puede hacer comparación del contenido genómico de diversas cepas.   
+
+La plataforma [Patric](https://www.patricbrc.org/portal/portal/patric/Home) permite realizar ensamblado de genomas on line. Además puede hacer comparación del contenido genómico de diversas cepas.   
 
 ## 2. Anotar genomas  
 Una vez que el genoma está ensamblado en contigs de nucleótidos, la plataforma [Rast](http://rast.nmpdr.org/) realiza la anotación del genoma en sus correspondientes secuencias de aminoácidos, y les asigna función según otros organismos parecidos.
