@@ -11,7 +11,7 @@ Descarga los aminoácidos y la lista de funciones.
 Ahora explora el genoma de lividans y realiza un blast de la enzima:  
 MKTTDIRIAGLGTYIPEIVDARKAVALGLYDADDYEFYGWTGAAVADDMPAPDMAVAAARQAMERSALHPHDIDFHIHACGHEQGPEGWSPQHYILRHLTDRDVPSFRVWQACSGLIGSLELAACYLKAVPERSAALLTGADNVGTPNFNRWAFGIQNGVLGDGGSAILLSKSEGFASLLSINTGSTAEVEEQYRGTEPLFPPSLTVGRGMDFKERLAAAGGLEETVAEVVRRQGELRTEIALRTLAEAGLEPGDVTRVCHVFTGQESYLKVILDPMGLSPDQGLLDFGRNLGHMTVNDQIVGLTHLVETGQVGPGDHVLIVAHGGGVSITCAVVRIDQRPDWAAG 
 ¿qué enzima es?  
-Finalmente, descarga un genoma de NCBI y anótalo. Es importante consultar el taxonomy Id para que RAST pueda realizar una anotación correcta.  
+Finalmente, descarga un genoma de [NCBI](http://www.ncbi.nlm.nih.gov/) y anótalo. Es importante consultar el taxonomy Id para que RAST pueda realizar una anotación correcta.  
 
 ## 3. Minar genomas    
 ### 3.1 Antismash  
