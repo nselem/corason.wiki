@@ -24,13 +24,15 @@ Ahora descarga el cluster de [arsenopolicétidos]( http://mibig.secondarymetabol
 ### 3.2 EvoMining 
 EvoMining es una plataforma de minería genómica inpirada en la evolución que localiza secuencias divergentes de familias de enzimas de metabolismo central que tengan alguna marca con enzimas de productos naturales.  
 
-Ve a la [web de EvoMining](http://148.247.230.39/newevomining/new/evomining_web/index.html)  
-y en el mapa de expansiones localiza *Streptomyces coelicolor* y las dos cepas de *Streptomyces lividans*.   
+Ve a la [web de EvoMining](http://148.247.230.39/newevomining/new/evomining_web/index.html) y en el mapa de expansiones localiza *Streptomyces coelicolor* y las dos cepas de *Streptomyces lividans*.   
 Tip: usar `ctrl + f` te ayuda a buscar rápido en una página web.  
      
-Puedes utilizar EvoMining para tu propio set de datosdescargado el programa siguiendo las instrucciones de [Git hub Evomining](https://github.com/nselem/EvoMining  )    
+Puedes utilizar EvoMining para tu propio set de datosdescargado el programa siguiendo las instrucciones de [Git hub Evomining](https://github.com/nselem/EvoMining/wiki )    
   
 ### 3.3 Corason    
-  
-https://github.com/nselem/EvoDivMet/wiki/Installation
-  
+[CORASON](https://github.com/nselem/EvoDivMet/wiki)  es un programa para buscar clusters relacionados a un cluster de interés al que llamaremos query-cluster.  
+[installation guide ](https://github.com/nselem/EvoDivMet/wiki/Installation)
+
+Consulta la página de [ejemplos](https://github.com/nselem/EvoDivMet/wiki/Examples) de CORASON.
+¿Qué enzimas están en el core de estos clusters?  
+¿Que organismo tiene dos clusters de sideróforos?    
