@@ -22,8 +22,9 @@ Observa el resultado de la minería en antiSMASH del genoma de [S. coelicolor](h
   
 Ahora descarga el cluster de [arsenopolicétidos]( http://mibig.secondarymetabolites.org/repository/BGC0001283/index.html#cluster-1) anotado en MiBig y mínalo en antismash .  
 ### 3.2 EvoMining 
-Ve a la  [web de EvoMining](http://148.247.230.39/newevomining/new/evomining_web/index.html)  
-y en el heatplot localiza Strptomyces Coelicolor y las dos cepas de Streptomyces lividans.  
+Ve a la [web de EvoMining](http://148.247.230.39/newevomining/new/evomining_web/index.html)  
+y en el heatplot localiza *Streptomyces coelicolor* y las dos cepas de *Streptomyces lividans*. 
+Tip: usar ctrl + f te ayuda a buscar rápido en una página web.     
 [Descarga Evomining](https://github.com/nselem/EvoMining  )  
 ### 3.3 Corason  
 https://github.com/nselem/EvoDivMet/wiki/Installation
