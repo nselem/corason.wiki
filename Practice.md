@@ -17,9 +17,10 @@ Finalmente, descarga un genoma de [NCBI](http://www.ncbi.nlm.nih.gov/) y anótal
 
 ## 3. Minar genomas    
 ### 3.1 Antismash  
-Observa el resultado de la minería en AntiSmash del genoma de [S. coelicolor](http://antismash.secondarymetabolites.org/upload/1ba73d39-3e13-49b9-ab5b-de8e1fa4815c/index.html)
+[antiSMASH](http://antismash.secondarymetabolites.org/) es una plataforma de minería genómica que busca similitud con una base de secuencias conocidas.  
+Observa el resultado de la minería en antiSMASH del genoma de [S. coelicolor](http://antismash.secondarymetabolites.org/upload/1ba73d39-3e13-49b9-ab5b-de8e1fa4815c/index.html)
   
-Mina en antismash el cluster de [arsenopolicétidos]( http://mibig.secondarymetabolites.org/repository/BGC0001283/index.html#cluster-1) notado en MiBig.  
+Ahora descarga el cluster de [arsenopolicétidos]( http://mibig.secondarymetabolites.org/repository/BGC0001283/index.html#cluster-1) anotado en MiBig y mínalo en antismash .  
 ### 3.2 EvoMining 
 Ve a la  [web de EvoMining](http://148.247.230.39/newevomining/new/evomining_web/index.html)  
 y en el heatplot localiza Strptomyces Coelicolor y las dos cepas de Streptomyces lividans.  
