@@ -6,7 +6,7 @@ La plataforma [Patric](https://www.patricbrc.org/portal/portal/patric/Home) perm
 
 ## 2. Anotar genomas  
 Una vez que el genoma está ensamblado en contigs de nucleótidos, la plataforma [Rast](http://rast.nmpdr.org/) realiza la anotación del genoma en sus correspondientes secuencias de aminoácidos, y les asigna función según otros organismos parecidos.
-Explora el genoma de Streptomyces coelicolor.
+Explora el genoma de *Streptomyces coelicolor*.
 Descarga los aminoácidos y la lista de funciones.  
 Ahora explora el genoma de lividans y realiza un blast de la enzima:  
 MKTTDIRIAGLGTYIPEIVDARKAVALGLYDADDYEFYGWTGAAVADDMPAPDMAVAAARQAMERSALHPHDIDFHIHACGHEQGPEGWSPQHYILRHLTDRDVPSFRVWQACSGLIGSLELAACYLKAVPERSAALLTGADNVGTPNFNRWAFGIQNGVLGDGGSAILLSKSEGFASLLSINTGSTAEVEEQYRGTEPLFPPSLTVGRGMDFKERLAAAGGLEETVAEVVRRQGELRTEIALRTLAEAGLEPGDVTRVCHVFTGQESYLKVILDPMGLSPDQGLLDFGRNLGHMTVNDQIVGLTHLVETGQVGPGDHVLIVAHGGGVSITCAVVRIDQRPDWAAG 
