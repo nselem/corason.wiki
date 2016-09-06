@@ -37,4 +37,4 @@ Consulta la página de [ejemplos](https://github.com/nselem/EvoDivMet/wiki/Examp
 ¿Que organismo tiene dos clusters de sideróforos?    
   
 Si deseas correr corason con tus propios datos sigue estas instrucciones.
-[installation guide ](https://github.com/nselem/EvoDivMet/wiki/Installation)
+[la guía de instalación ](https://github.com/nselem/EvoDivMet/wiki/Installation)
