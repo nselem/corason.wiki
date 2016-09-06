@@ -31,8 +31,10 @@ Puedes utilizar EvoMining para tu propio set de datosdescargado el programa sigu
   
 ### 3.3 Corason    
 [CORASON](https://github.com/nselem/EvoDivMet/wiki)  es un programa para buscar clusters relacionados a un cluster de interés al que llamaremos query-cluster.  
-[installation guide ](https://github.com/nselem/EvoDivMet/wiki/Installation)
 
 Consulta la página de [ejemplos](https://github.com/nselem/EvoDivMet/wiki/Examples) de CORASON.
 ¿Qué enzimas están en el core de estos clusters?  
 ¿Que organismo tiene dos clusters de sideróforos?    
+  
+Si deseas correr corason con tus propios datos sigue estas instrucciones.
+[installation guide ](https://github.com/nselem/EvoDivMet/wiki/Installation)
