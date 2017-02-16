@@ -47,7 +47,7 @@ file.query (aminoacid fasta file) Save as many queries as you wish to process.
 Use absolute paths, if you don’t know the path to your dir, place yourself on your directory and type on the terminal  
 `$ pwd`  
 **/usr/src/CORASON** is fixed at the docker images, you should always use this name.  
-
+** on windows ** `docker-machine ssh default` to be able to share volumes    
 
 ### 2.3 Run CORASON inside your docker  
 
