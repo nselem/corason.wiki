@@ -12,5 +12,5 @@ If you have docker installed jus download the image nselem/big-scape:
 And then run the image at the directory where you have your inputdir  
 
 `docker run -i -t -v $(pwd):/usr/src nselem/big-scape /bin/bash`   
-python /home/BiG-SCAPE/bigscape.py -i myInputfolder -o myOutputFolder    
+`python /home/BiG-SCAPE/bigscape.py -i myInputfolder -o myOutputFolder    `
 
