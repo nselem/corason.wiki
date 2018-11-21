@@ -1,5 +1,5 @@
 ## Welcome to the CORASON wiki!
-#**CORASON-BGC** 
+# **CORASON-BGC** 
 #### CORe Analysis of Syntenic Orthologs to prioritize Natural Product-Biosynthetic Gene Cluster  
 by Cruz-Morales Pablo and Sélem-Mojica Nelly  
 [[https://github.com/nselem/corason/blob/master/IMAGES/ClusterDesD.png]]  
