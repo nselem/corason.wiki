@@ -65,8 +65,8 @@ Outputs will be on the new folder /mypath/mydir/query
 On this example query file was yourquery.query and input directory was /home/mydir, output files are located on /home/mydir/yourquery  
 ### Links  
 Code and docker file located at:  
-[Code] (https://github.com/nselem/corason)  
-[Docker] (https://hub.docker.com/r/nselem/corason/  )  
+[Code](https://github.com/nselem/corason)  
+[Docker](https://hub.docker.com/r/nselem/corason/  )  
 
 ### curl installation
 - `$ which curl`
