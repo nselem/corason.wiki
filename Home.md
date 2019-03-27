@@ -15,7 +15,7 @@ Given a reference cluster CORASON helps you find similar clusters colouring them
 
 # Evomining
 ### Previous CORASON work
-[Evomining] (http://148.247.230.39/newevomining/new/evomining_web/index.html) is a functional phylogenomics method for identification of expanded, re-purposed enzyme families, with the potential to catalyse new conversions in natural product biosynthesis.   
+[Evomining](http://148.247.230.39/newevomining/new/evomining_web/index.html) is a functional phylogenomics method for identification of expanded, re-purposed enzyme families, with the potential to catalyse new conversions in natural product biosynthesis.   
   
 [[[https://github.com/nselem/corason/blob/master/IMAGES/EvominingTree.png|alt="EvoMiningTree"]]](http://148.247.230.39/newevomining/new/evomining_web/index.html)
 
