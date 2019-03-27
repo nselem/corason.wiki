@@ -20,10 +20,10 @@ Given a reference cluster CORASON helps you find similar clusters colouring them
 [[[https://github.com/nselem/corason/blob/master/IMAGES/EvominingTree.png|alt="EvoMiningTree"]]](http://148.247.230.39/newevomining/new/evomining_web/index.html)
 
 ### Previous work on genome mining  
-[EvoMining: biosynthetic gene clusters allows discovery of arseno-organic metabolites] (http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)   
-[Evomining news] (https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)   
+[EvoMining: biosynthetic gene clusters allows discovery of arseno-organic metabolites](http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)   
+[Evomining news](https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)   
 
 ### Reviews on genome Mining
-[Ziemert et al, June 2016] (http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract)  
-[Marnix & Fischbach, 2015] (http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)  
+[Ziemert et al, June 2016](http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract)  
+[Marnix & Fischbach, 2015](http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)  
 [The Secondary Metabolite Bioinformatics Portal] (http://www.secondarymetabolites.org/mining/)  
