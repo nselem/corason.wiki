@@ -112,7 +112,7 @@ For float values (as e_value, e_core etc) 0.001 will work, but .001 won't do it.
 This is a detailed CORASON tutorial to find syntenic clusters and sort them phylogenetically.
 
 When we run the commands:  
-`$ docker run -i -t -v /mypath/mydir:/usr/src/CORASON nselem/evodivmet /bin/bash`  
+`$ docker run -i -t -v $(pwd):/home/output nselem/evodivmet /bin/bash`  
 `$ corason.pl -q DesC.query -rast_ids RAST_CORASON -s 242137` 
 
 First we are opening a docker container that has CORASON installed, and second we are runing CORASON with arguments: 
