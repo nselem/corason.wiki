@@ -46,12 +46,12 @@ file.query (aminoacid fasta file) Save as many queries as you wish to process.
 
 ### 2.2 Run your docker nselem/corason image  
 
-`$ docker run -i -t -v /mypath/mydir:/usr/src/CORASON  nselem/corason/bin/bash`
+`$ docker run -i -t -v /mypath/mydir:/home/output nselem/corason/bin/bash`
 
 **/mypath/mydir/** is your local directory were you store your inputs, can have any name you choose.  
 Use absolute paths, if you don’t know the path to your dir, place yourself on your directory and type on the terminal  
 `$ pwd`  
-**/usr/src/CORASON** is fixed at the docker images, you should always use this name.  
+**/home/output** is fixed at the docker images, you should always use this name.  
 ** on windows ** `docker-machine ssh default` to be able to share volumes    
 
 ### 2.3 Run CORASON inside your docker  
